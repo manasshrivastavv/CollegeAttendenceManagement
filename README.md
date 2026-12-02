@@ -1,7 +1,5 @@
 # 🎓 College Attendance Management System
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c](https://img.shields.io/badge/Language-C-blue?style=for-the-badge\&logo=c)" />   \<img src="[https://img.shields.io/badge/Concept-Data%20Structures-orange?style=for-the-badge](https://img.shields.io/badge/Concept-Data%20Structures-orange?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Project-Console%20Based-success?style=for-the-badge](https://img.shields.io/badge/Project-Console%20Based-success?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-Developing-yellow?style=for-the-badge](https://img.shields.io/badge/Status-Developing-yellow?style=for-the-badge)" /> \</p>
-
 ## 📌 About The Project
 
 The **College Attendance Management System** is a menu-driven application developed using the C programming language.
